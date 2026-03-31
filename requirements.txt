@@ -1,0 +1,9 @@
+flask
+spacy
+scikit-learn
+beautifulsoup4
+requests
+textblob
+rake-nltk
+nltk
+joblib
